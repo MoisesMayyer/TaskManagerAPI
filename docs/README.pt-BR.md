@@ -1,4 +1,4 @@
-<h1 align="center">Gerenciador de Tarefas API</h1>
+<h1 align="center">TaskManagerAPI</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python">
@@ -63,8 +63,8 @@ Crie, conclua, cancele e exclua tarefas pessoais. Cada tarefa tem nome, descriç
 Pré-requisitos: **Docker** com **Docker Compose** e Git.
 
 ```bash
-git clone https://github.com/MoisesMayyer/GerenciadorDeTarefas.git
-cd GerenciadorDeTarefas
+git clone https://github.com/MoisesMayyer/TaskManagerAPI.git
+cd TaskManagerAPI
 docker compose up --build
 ```
 

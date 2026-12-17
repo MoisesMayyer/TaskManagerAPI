@@ -63,8 +63,8 @@ Create, complete, cancel, and delete personal tasks. Each task has a name, descr
 Prerequisites: **Docker** with **Docker Compose** and Git.
 
 ```bash
-git clone https://github.com/MoisesMayyer/GerenciadorDeTarefas.git
-cd GerenciadorDeTarefas
+git clone https://github.com/MoisesMayyer/TaskManagerAPI.git
+cd TaskManagerAPI
 docker compose up --build
 ```
 

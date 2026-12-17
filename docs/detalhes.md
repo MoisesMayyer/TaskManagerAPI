@@ -1,4 +1,4 @@
-<h1 align="center">Detalhes Técnicos — Gerenciador de Tarefas</h1>
+<h1 align="center">Detalhes Técnicos — TaskManagerAPI</h1>
 
 <p align="center">Idioma: <strong>Português (BR)</strong> · <a href="details.md">English</a></p>
 
@@ -123,7 +123,7 @@ Abra **http://localhost:5500**. Módulos ES precisam de HTTP; `file://` não fun
 ## Estrutura do projeto
 
 ```text
-GerenciadorDeTarefas/
+TaskManagerAPI/
 ├── alembic/versions/          # revisões de schema
 ├── backend/
 │   ├── app/
