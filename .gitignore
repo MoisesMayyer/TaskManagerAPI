@@ -5,7 +5,7 @@ __pycache__/
 .idea/
 /task.json
 *.db
-/docs/README.md
+/frontend/README.md
 .pytest_cache/
 .coverage
 htmlcov/

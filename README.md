@@ -136,8 +136,8 @@ Ao iniciar, o comando aplica as migrações antes de subir a API. O `PYTHONPATH=
 
 **Frontend — GitHub Pages**
 
-- Publicado a partir de `docs/` na branch `main`.
-- `docs/js/api.js` aponta por padrão para a API no Render.
+- Publicado a partir de `frontend/` na branch `main`.
+- `frontend/js/api.js` aponta por padrão para a API no Render.
 - Para outra API, defina `window.TASK_API_URL` antes do `main.js` ou grave `gerenciador.apiUrl` no `localStorage`.
 
 **Banco e CORS**
@@ -209,7 +209,7 @@ curl -i -X DELETE http://localhost:8000/tarefas/deletar_tarefa/1 \
 Para usar o frontend localmente, mantenha os containers em execução e, em outro terminal, abra os arquivos:
 
 ```bash
-python -m http.server 5500 --directory docs
+python -m http.server 5500 --directory frontend
 ```
 
 Abra **http://localhost:5500**. Módulos ES precisam de HTTP; abrir com `file://` não funciona. A API local fica em `http://localhost:8000`.
@@ -283,7 +283,7 @@ GerenciadorDeTarefas/
 │   │   └── main.py            # app, CORS, limiter e routers
 │   ├── .env.example           # modelo das variáveis de ambiente
 │   └── tests/routes/          # auth, sistema, tarefas e usuários
-├── docs/                      # frontend publicado no GitHub Pages
+├── frontend/                  # frontend publicado no GitHub Pages
 │   ├── css/style.css
 │   ├── js/                    # api, auth, main, perfil, task-model, tasks, theme, ui
 │   └── index.html
@@ -326,7 +326,7 @@ GerenciadorDeTarefas/
 - **Sintaxe dos módulos JS** (verificação local):
 
 ```bash
-node --experimental-default-type=module --check docs/js/*.js
+node --experimental-default-type=module --check frontend/js/*.js
 ```
 
 ## Status do projeto

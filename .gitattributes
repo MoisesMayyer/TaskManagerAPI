@@ -1,2 +1,37 @@
-# Auto detect text files and perform LF normalization
+# Normalização de fim de linha
 * text=auto
+
+# Diffs legíveis nas linguagens do projeto
+*.py     text diff=python
+*.js     text diff=javascript
+*.html   text diff=html
+*.css    text diff=css
+*.md     text diff=markdown
+*.yml    text diff=yaml
+*.yaml   text diff=yaml
+*.ini    text diff=ini
+Dockerfile text diff=dockerfile
+
+
+alembic/versions/** linguist-vendored
+
+frontend/**/*.html linguist-detectable=true -linguist-vendored
+frontend/**/*.css  linguist-detectable=true -linguist-vendored
+frontend/**/*.js   linguist-detectable=true -linguist-vendored
+
+# Binários (evita diff quebrado)
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.svg  binary
+*.woff binary
+*.woff2 binary
+*.ttf  binary
+*.eot  binary
+*.pdf  binary
+
+# Arquivos do próprio Git
+.gitignore text
+.gitattributes text
